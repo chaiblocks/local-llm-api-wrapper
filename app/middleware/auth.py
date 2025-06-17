@@ -1,1 +1,2 @@
-def validate_key(): pass
+def validate_key(): # OPTIONS fix
+    pass
