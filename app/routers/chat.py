@@ -1,1 +1,1 @@
-# OpenAI Schema compliance refactor
+# Dynamic model switching
