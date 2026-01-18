@@ -1,2 +1,1 @@
-# local-llm-api-wrapper
-FastAPI wrapper for Ollama.
+# local-llm-api-wrapper v1.0.0
